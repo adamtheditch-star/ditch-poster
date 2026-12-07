@@ -403,6 +403,14 @@
     "mixcloud:theditch-emmet-odonnell-the-weekly-digress-61:story": {
       "at": "2026-12-06T11:42:38.620169+00:00",
       "id": "18655093468029019"
+    },
+    "weekly:20261207:feed": {
+      "at": "2026-12-07T11:00:46.384346+00:00",
+      "id": "18017619872759118"
+    },
+    "weekly:20261207:story": {
+      "at": "2026-12-07T11:01:01.030044+00:00",
+      "id": "18110285936347209"
     }
   },
   "known": {
@@ -778,7 +786,7 @@
     "945cdc7d978b": {
       "title": "Mostly Listening",
       "start": "2026-12-09T20:00:00+00:00",
-      "end": "2026-12-09T21:00:00+00:00",
+      "end": "2026-12-09T21:01:00+00:00",
       "host": "Matt Nida",
       "image_url": "https://images.radio.co/album_art/sd72a8fdcd/playlist.1115352.100.1795956907.jpg",
       "source": "radioco",
@@ -787,7 +795,7 @@
     "268b345d0b1c": {
       "title": "Mostly Listening",
       "start": "2026-12-10T11:00:00+00:00",
-      "end": "2026-12-10T12:00:00+00:00",
+      "end": "2026-12-10T12:01:00+00:00",
       "host": "Matt Nida",
       "image_url": "https://images.radio.co/album_art/sd72a8fdcd/playlist.1115352.100.1795956907.jpg",
       "source": "radioco",
@@ -946,5 +954,6 @@
       "source": "radioco",
       "colour": "#339af0"
     }
-  }
+  },
+  "live_since": "2026-12-07T15:47:21.481420+00:00"
 }
