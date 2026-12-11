@@ -423,6 +423,18 @@
     "4d527e5f7fa5:coming_up:story": {
       "at": "2026-12-10T20:21:34.069032+00:00",
       "id": "18044653490847469"
+    },
+    "b95c93fa07c2:coming_up:story": {
+      "at": "2026-12-11T08:31:35.309308+00:00",
+      "id": "18123186269104481"
+    },
+    "fa1f25dc2d4c:replay:story": {
+      "at": "2026-12-11T10:02:06.879129+00:00",
+      "id": "17910054036604056"
+    },
+    "mixcloud:theditch-bonz-pausa-4th-dec-2026:story": {
+      "at": "2026-12-11T10:37:19.036864+00:00",
+      "id": "18349134109258070"
     }
   },
   "known": {
@@ -834,7 +846,7 @@
     "fa1f25dc2d4c": {
       "title": "HomeStay",
       "start": "2026-12-11T11:00:00+00:00",
-      "end": "2026-12-11T12:00:00+00:00",
+      "end": "2026-12-11T12:07:00+00:00",
       "host": "DJ Stayhome",
       "image_url": "",
       "source": "radioco",
@@ -974,6 +986,15 @@
       "image_url": "",
       "source": "radioco",
       "colour": "#ff922b"
+    },
+    "bf617053ebbb": {
+      "title": "What I Might Play",
+      "start": "2026-12-11T17:00:00+00:00",
+      "end": "2026-12-11T18:00:00+00:00",
+      "host": "Eamon Sweeney",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#20c997"
     }
   },
   "live_since": "2026-12-07T15:47:21.481420+00:00"
