@@ -995,6 +995,123 @@
       "image_url": "",
       "source": "radioco",
       "colour": "#20c997"
+    },
+    "838824e07558": {
+      "title": "\u00c9irigh (EYE-ree)",
+      "start": "2026-12-21T09:30:00+00:00",
+      "end": "2026-12-21T10:30:00+00:00",
+      "host": "Adam Clarke",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#ff6b6b"
+    },
+    "e8c3555e7890": {
+      "title": "Pausa",
+      "start": "2026-12-21T10:30:00+00:00",
+      "end": "2026-12-21T11:30:00+00:00",
+      "host": "bonz",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#22b8cf"
+    },
+    "de1ff8b04971": {
+      "title": "The Improvement Room",
+      "start": "2026-12-21T20:00:00+00:00",
+      "end": "2026-12-21T21:00:00+00:00",
+      "host": "Chris Bruce",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#fcc419"
+    },
+    "1544aeeee185": {
+      "title": "\u00c9irigh (EYE-ree)",
+      "start": "2026-12-22T09:30:00+00:00",
+      "end": "2026-12-22T10:30:00+00:00",
+      "host": "Adam Clarke",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#ff6b6b"
+    },
+    "fd2132a998ab": {
+      "title": "The Improvement Room",
+      "start": "2026-12-22T11:00:00+00:00",
+      "end": "2026-12-22T12:00:00+00:00",
+      "host": "Chris Bruce",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#fcc419"
+    },
+    "c4c7ecb75ffb": {
+      "title": "The Weekly Digress",
+      "start": "2026-12-22T20:00:00+00:00",
+      "end": "2026-12-22T21:00:00+00:00",
+      "host": "Emmet O'Donnell",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#20c997"
+    },
+    "1777b4ad5bc0": {
+      "title": "The Weekly Digress",
+      "start": "2026-12-23T11:00:00+00:00",
+      "end": "2026-12-23T12:00:00+00:00",
+      "host": "Emmet O'Donnell",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#20c997"
+    },
+    "acdea21ee75c": {
+      "title": "Mostly Listening",
+      "start": "2026-12-23T20:00:00+00:00",
+      "end": "2026-12-23T21:00:00+00:00",
+      "host": "Matt Nida",
+      "image_url": "https://images.radio.co/album_art/sd72a8fdcd/playlist.1115352.100.1795956907.jpg",
+      "source": "radioco",
+      "colour": "#5c7cfa"
+    },
+    "25f1b6d310f0": {
+      "title": "Mostly Listening",
+      "start": "2026-12-24T11:00:00+00:00",
+      "end": "2026-12-24T12:00:00+00:00",
+      "host": "Matt Nida",
+      "image_url": "https://images.radio.co/album_art/sd72a8fdcd/playlist.1115352.100.1795956907.jpg",
+      "source": "radioco",
+      "colour": "#5c7cfa"
+    },
+    "5c08b3228dc9": {
+      "title": "HomeStay",
+      "start": "2026-12-24T20:00:00+00:00",
+      "end": "2026-12-24T21:00:00+00:00",
+      "host": "DJ Stayhome",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#cc5de8"
+    },
+    "f95024ffa6b6": {
+      "title": "Pausa",
+      "start": "2026-12-25T09:30:00+00:00",
+      "end": "2026-12-25T10:30:00+00:00",
+      "host": "bonz",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#22b8cf"
+    },
+    "1c19172aa786": {
+      "title": "HomeStay",
+      "start": "2026-12-25T11:00:00+00:00",
+      "end": "2026-12-25T12:00:00+00:00",
+      "host": "DJ Stayhome",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#cc5de8"
+    },
+    "d0508a97eaf9": {
+      "title": "The Ditch Omnibus",
+      "start": "2026-12-26T10:00:00+00:00",
+      "end": "2026-12-26T15:00:00+00:00",
+      "host": "",
+      "image_url": "",
+      "source": "radioco",
+      "colour": "#339af0"
     }
   },
   "live_since": "2026-12-07T15:47:21.481420+00:00"
