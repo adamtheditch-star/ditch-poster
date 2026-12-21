@@ -511,6 +511,14 @@
     "e8c3555e7890:coming_up:story": {
       "at": "2026-12-21T09:31:52.856121+00:00",
       "id": "18078365873491091"
+    },
+    "weekly:20261221:feed": {
+      "at": "2026-12-21T12:38:00.407732+00:00",
+      "id": "18137227433494567"
+    },
+    "weekly:20261221:story": {
+      "at": "2026-12-21T12:38:14.324775+00:00",
+      "id": "18115446665231048"
     }
   },
   "known": {
@@ -1093,7 +1101,7 @@
     "de1ff8b04971": {
       "title": "The Improvement Room",
       "start": "2026-12-21T20:00:00+00:00",
-      "end": "2026-12-21T21:00:00+00:00",
+      "end": "2026-12-21T20:57:00+00:00",
       "host": "Chris Bruce",
       "image_url": "",
       "source": "radioco",
@@ -1111,7 +1119,7 @@
     "fd2132a998ab": {
       "title": "The Improvement Room",
       "start": "2026-12-22T11:00:00+00:00",
-      "end": "2026-12-22T12:00:00+00:00",
+      "end": "2026-12-22T11:57:00+00:00",
       "host": "Chris Bruce",
       "image_url": "",
       "source": "radioco",
@@ -1120,7 +1128,7 @@
     "c4c7ecb75ffb": {
       "title": "The Weekly Digress",
       "start": "2026-12-22T20:00:00+00:00",
-      "end": "2026-12-22T21:00:00+00:00",
+      "end": "2026-12-22T21:14:00+00:00",
       "host": "Emmet O'Donnell",
       "image_url": "",
       "source": "radioco",
@@ -1129,7 +1137,7 @@
     "1777b4ad5bc0": {
       "title": "The Weekly Digress",
       "start": "2026-12-23T11:00:00+00:00",
-      "end": "2026-12-23T12:00:00+00:00",
+      "end": "2026-12-23T12:14:00+00:00",
       "host": "Emmet O'Donnell",
       "image_url": "",
       "source": "radioco",
@@ -1138,7 +1146,7 @@
     "acdea21ee75c": {
       "title": "Mostly Listening",
       "start": "2026-12-23T20:00:00+00:00",
-      "end": "2026-12-23T21:00:00+00:00",
+      "end": "2026-12-23T21:10:00+00:00",
       "host": "Matt Nida",
       "image_url": "https://images.radio.co/album_art/sd72a8fdcd/playlist.1115352.100.1795956907.jpg",
       "source": "radioco",
@@ -1147,7 +1155,7 @@
     "25f1b6d310f0": {
       "title": "Mostly Listening",
       "start": "2026-12-24T11:00:00+00:00",
-      "end": "2026-12-24T12:00:00+00:00",
+      "end": "2026-12-24T12:10:00+00:00",
       "host": "Matt Nida",
       "image_url": "https://images.radio.co/album_art/sd72a8fdcd/playlist.1115352.100.1795956907.jpg",
       "source": "radioco",
